@@ -4,7 +4,7 @@ Smithery is the de-facto upstream MCP registry that Windsurf, Cursor, Claude Des
 
 ## Step-by-step (5 minutes)
 
-1. Open https://smithery.ai/new
+1. Open https://smithery.ai and start a new MCP server submission
 2. Paste the server URL: `https://www.openaccountants.com/api/mcp`
 3. Smithery's autoscanner will introspect the server and pre-fill:
    - Name: OpenAccountants
